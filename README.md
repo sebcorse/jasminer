@@ -157,7 +157,7 @@ everything itself.
 
 ## Donations
 
-jasre is free and takes no fee. If you find it useful, donations in ETHW are
+jasre is free and takes no fee. If you find it useful, donations are
 welcome:
 
 `0x928D9302A37686Ece967816B81d35824200A3976`
